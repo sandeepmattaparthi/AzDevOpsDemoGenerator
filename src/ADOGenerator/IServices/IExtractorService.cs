@@ -8,6 +8,7 @@ using System.Threading.Tasks;
 
 namespace ADOGenerator.IServices
 {
+    // new line is added
     public interface IExtractorService
     {
         ProjectConfigurations ProjectConfiguration(Project model);
